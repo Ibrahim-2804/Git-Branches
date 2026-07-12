@@ -1,0 +1,5 @@
+print("shahzaib")
+print("shahzaib")
+print("hamza")
+print("arham")
+print("abdul")
